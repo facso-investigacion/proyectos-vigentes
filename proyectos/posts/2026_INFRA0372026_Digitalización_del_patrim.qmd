@@ -1,0 +1,17 @@
+---
+title: "Digitalización del patrimonio cultural en Chile: Laboratorio de Antropología y Arqueología Digital"
+date: "2026-01-01"
+author: "Pablo Mendez-Quiros"
+author_url: "https://colaboratoriocienciassociales.uchile.cl/investigadores-ficha-79"
+departamento: "Antropología"
+coinvestigadores: "Daniella Jofré & Kornelius Kupczik"
+categories: ["Proyecto de Investigación"]
+concurso: "Apoyo A La Infraestructura Para La Investigación"
+codigo_proyecto: "INFRA 037/2026"
+fecha_inicio: "2026"
+fecha_termino: "2027"
+duracion: "12 meses"
+orden: "f3c8"
+about:
+  template: marquee
+---

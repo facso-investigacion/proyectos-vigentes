@@ -1,0 +1,17 @@
+---
+title: "MIRAR, Red de Investigación en Movimientos Sociales, Represión, Acción Colectiva y Radicalismo"
+date: "2026-01-01"
+author: "Karina Navarro"
+author_url: "https://colaboratoriocienciassociales.uchile.cl/investigadores-ficha-30"
+departamento: "Sociología"
+coinvestigadores: "Loreto Leiva, María José Reyes & Rodrigo Asun"
+categories: ["Proyecto de Investigación"]
+concurso: "Redes, Núcleo E Iniciativas De Colaboración Académica De Carácter Transdisciplinario (Rnit)"
+codigo_proyecto: "temp\_10\_2026\_4"
+fecha_inicio: "2026"
+fecha_termino: "2027"
+duracion: "12 meses"
+orden: "f3c8"
+about:
+  template: marquee
+---

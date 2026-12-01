@@ -1,0 +1,17 @@
+---
+title: "Red de investigación en interseccionalidad, género y prácticas de resistencia (Rediger)"
+date: "2026-01-01"
+author: "Catalina Arteaga"
+author_url: "https://colaboratoriocienciassociales.uchile.cl/investigadores-ficha-17"
+departamento: "Sociología"
+coinvestigadores: "Paulina Osorio"
+categories: ["Proyecto de Investigación"]
+concurso: "Redes, Núcleo E Iniciativas De Colaboración Académica De Carácter Transdisciplinario (Rnit)"
+codigo_proyecto: "temp\_10\_2026\_1"
+fecha_inicio: "2026"
+fecha_termino: "2027"
+duracion: "12 meses"
+orden: "f3c8"
+about:
+  template: marquee
+---

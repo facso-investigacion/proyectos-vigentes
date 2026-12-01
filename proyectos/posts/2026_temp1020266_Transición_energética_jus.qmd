@@ -1,0 +1,16 @@
+---
+title: "Transición energética justa y patrimonios en la región de Ñuble: perspectivas inter y transdisciplinarias"
+date: "2026-01-01"
+author: "Marisol Facuse"
+author_url: "https://colaboratoriocienciassociales.uchile.cl/investigadores-ficha-28"
+departamento: "Sociología"
+categories: ["Proyecto de Investigación"]
+concurso: "Redes, Núcleo E Iniciativas De Colaboración Académica De Carácter Transdisciplinario (Rnit)"
+codigo_proyecto: "temp\_10\_2026\_6"
+fecha_inicio: "2026"
+fecha_termino: "2027"
+duracion: "12 meses"
+orden: "f3c8"
+about:
+  template: marquee
+---
